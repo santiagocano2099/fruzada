@@ -6,8 +6,10 @@ Sitio estático: no requiere servidor, base de datos ni pagos. Se monta gratis e
 - `index.html` — el sitio completo (HTML, CSS y JS en un solo archivo, sin librerías)
 - `404.html` — página de error
 - `robots.txt`, `sitemap.xml` — SEO
-- `favicon.svg`, `apple-touch-icon.png`, `icon-512.png`, `site.webmanifest` — íconos
-- `og-image.png` — imagen al compartir en WhatsApp, Facebook, X
+- `favicon-48.png`, `apple-touch-icon.png`, `icon-512.png`, `site.webmanifest` — íconos
+- `og-image.jpg` — imagen al compartir en WhatsApp, Facebook, X (foto real del producto)
+- `img/` — fotos del producto en .webp (empaques, fotos reales, pasos)
+- `video/` — video en .mp4 (H.264, ~2 MB) y su portada
 - `_headers` — seguridad y caché (Netlify y Cloudflare Pages lo leen solos)
 
 ## Opción 1 (la más fácil): Netlify Drop — 2 minutos
@@ -34,8 +36,17 @@ Sitio estático: no requiere servidor, base de datos ni pagos. Se monta gratis e
 
 ## Qué revisar/editar antes de publicar
 Busca en `index.html` y ajusta:
-- **Sabores**: Fresa, Mango, Piña, Manzana, Plátano, Berries (objeto `F` en el script y lista JSON-LD arriba).
+- **Sabores**: Fresa, Piña, Manzana (objeto `F` en el script y lista JSON-LD arriba).
 - **Redes**: enlaces a Instagram/Facebook/TikTok `fruzada` en el pie de página — confirma los usuarios reales.
 - **Teléfono**: 771 244 4806 (`wa.me/527712444806`).
 - **Afirmaciones**: la línea Kids dice "sin azúcares añadidos / sin sellos". Verifica que cada texto coincida con la etiqueta.
 - **Fotos reales**: cuando tengan fotos de producto, cambia las ilustraciones SVG o súmalas (usa formato .webp y `alt` descriptivo).
+
+## Cambios del 3 dic 2026
+- Fotos reales de los empaques y del producto, optimizadas en .webp.
+- Video comprimido para web: se reproduce en silencio al llegar a él y solo se descarga en ese momento.
+- Se destaca: sin sellos de advertencia, un solo ingrediente, sin azúcar añadida, vegana y sin gluten.
+- SEO: datos estructurados de producto (con información nutrimental), video y preguntas frecuentes; sitemap con imágenes y video.
+- Al subir a GitHub: sube también las carpetas `img` y `video` y el archivo `og-image.jpg`. `og-image.png` ya no se usa.
+- Iconotipo (la piña del logo) en el menú, la pestaña del navegador y el ícono de la app. `favicon.svg` ya no se usa.
+- Fotos de la galería reemplazadas por las fotos de producto con fruta (fresa, piña y manzana).

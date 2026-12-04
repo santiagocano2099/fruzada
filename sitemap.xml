@@ -1,4 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fruzada.com/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://fruzada.com/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <image:image><image:loc>https://fruzada.com/img/fruzada-fresa.webp</image:loc></image:image>
+    <image:image><image:loc>https://fruzada.com/img/fruzada-pina.webp</image:loc></image:image>
+    <image:image><image:loc>https://fruzada.com/img/fruzada-manzana.webp</image:loc></image:image>
+    <image:image><image:loc>https://fruzada.com/img/fruzada-reverso-manzana.webp</image:loc></image:image>
+    <image:image><image:loc>https://fruzada.com/img/foto-fresa.webp</image:loc></image:image>
+    <image:image><image:loc>https://fruzada.com/img/foto-pina.webp</image:loc></image:image>
+    <image:image><image:loc>https://fruzada.com/img/foto-manzana.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://fruzada.com/video/fruzada-poster.webp</video:thumbnail_loc>
+      <video:title>Conoce FRUZADA, fruta liofilizada</video:title>
+      <video:description>Video de lanzamiento de FRUZADA: fresa, piña y manzana liofilizadas, crujientes y sin sellos.</video:description>
+      <video:content_loc>https://fruzada.com/video/fruzada-lanzamiento.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+    </video:video>
+  </url>
 </urlset>
